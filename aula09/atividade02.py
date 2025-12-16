@@ -20,16 +20,17 @@ imc = calc(altura, peso)
 
 match imc:
     case imc if imc <= 16.9:
-        print('Muito abaixo do peso')
-    case imc if imc > 18.4:
-        print('Abaixo do peso')
-    case imc if imc < 24.9:
-        print('peso normal')
-    case imc if imc < 29.9:
-        print('Acima do peso')
-    case imc if imc < 34.9:
-        print('Obesidade grau I')
+        print(f'Muito abaixo do peso seu IMC é: {imc:.2f} filé de borboleta')
+    case imc if imc <= 18.4:
+        print(f'Abaixo do peso seu IMC é: {imc:.2f} frango')
+    case imc if imc <= 24.9:
+        print(f'peso normal seu IMC é: {imc:.2f} galeto')
+    case imc if imc <= 29.9:
+        print(f'Acima do peso seu IMC é: {imc:.2f} fica de olho')
+    case imc if imc <= 34.9:
+        print(f'Obesidade grau I seu IMC é: {imc:.2f} gordo')
     case imc if imc <= 40:
-        print('Obesidade grau II')
-    case imc if imc > 40:
-        print('Obesidade grau III')
+        print(f'Obesidade grau II seu IMC é: {imc:.2f} mamute')
+    case imc if 40 < imc:
+        print(f'Obesidade grau III seu IMC é: {imc:.2f} dinossauro')
+
